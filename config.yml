@@ -155,6 +155,7 @@ params:
     systems:
         - name: Spline
           category: Services
+          link: https://getspline.onrender.com
 
     # What date format to use?
     #
